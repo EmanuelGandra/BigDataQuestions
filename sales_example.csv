@@ -1,0 +1,11 @@
+transaction_id,product_id,product_name,category,quantity,price,seller_id,region,timestamp
+T001,P001,Notebook Dell,Eletrônicos,1,3500.00,S001,Sudeste,2025-01-15 10:30:00
+T002,P002,Mouse Logitech,Eletrônicos,2,150.00,S002,Sul,2025-01-15 11:45:00
+T003,P001,Notebook Dell,Eletrônicos,1,3500.00,S001,Nordeste,2025-01-15 14:20:00
+T004,P003,Livro Python,Livros,3,80.00,S003,Sudeste,2025-01-15 15:30:00
+T005,P004,Cadeira Gamer,Móveis,1,1200.00,S002,Sul,2025-01-16 09:15:00
+T006,P002,Mouse Logitech,Eletrônicos,5,150.00,S001,Centro-Oeste,2025-01-16 10:30:00
+T007,P005,Mesa Office,Móveis,1,800.00,S004,Nordeste,2025-01-16 13:45:00
+T008,P001,Notebook Dell,Eletrônicos,2,3500.00,S001,Sudeste,2025-01-16 16:20:00
+T009,P003,Livro Python,Livros,1,80.00,S003,Norte,2025-01-17 11:30:00
+T010,P006,Teclado Mecânico,Eletrônicos,3,450.00,S002,Sul,2025-01-17 14:15:00
